@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <title>Kaffeparty AB - Produkter</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap 5 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    >
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <!-- Google Fonts – sans-serif -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+<header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-coffee-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+                <img src="logo.svg" alt="Kaffeparty AB" class="me-2" style="height: 32px;">
+                Kaffeparty AB
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#mainNavbar" aria-controls="mainNavbar"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Index</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="produkter.html">Produkter</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="om-oss.html">Om oss</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main class="flex-fill py-5">
+    <div class="container">
+
+        <!-- Sidtitel -->
+        <div class="text-center mb-4">
+            <h1 class="text-coffee fw-bold mb-2">Våra produkter</h1>
+            <p class="lead mb-0">
+                Här hittar du våra kaffemaskiner och våra populära kaffeparty-paket.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Vänster: Kaffemaskiner -->
+            <div class="col-lg-7">
+                <div class="section-card">
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="bi bi-cup-hot-fill text-coffee me-2 fs-4"></i>
+                        <h2 class="h4 text-coffee mb-0">Kaffemaskiner</h2>
+                    </div>
+                    <p>
+                        Vi erbjuder driftsäkra och moderna kaffemaskiner anpassade för olika typer av
+                        arbetsplatser – från små kontor till större organisationer.
+                    </p>
+
+                    <div class="row g-4 mt-1">
+
+                        <!-- Maskin 1 -->
+                        <div class="col-sm-6">
+                            <div class="product-card h-100">
+                                <img src="img/coffee-5037800_640.jpg"
+                                     alt="Espresso Pro 300" class="img-fluid">
+                                <div class="p-3">
+                                    <h3 class="h5 text-coffee mb-1">Espresso Pro 300</h3>
+                                    <p class="mb-2">
+                                        Kompakt espressomaskin med enkel hantering – perfekt för mindre kontor
+                                        upp till 10 personer.
+                                    </p>
+                                    <p class="price-tag mb-0">Pris: 7 995 kr</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Maskin 2 -->
+                        <div class="col-sm-6">
+                            <div class="product-card h-100">
+                                <img src="img/cafe-5451305_640.jpg"
+                                     alt="Office Brew XL" class="img-fluid">
+                                <div class="p-3">
+                                    <h3 class="h5 text-coffee mb-1">Office Brew XL</h3>
+                                    <p class="mb-2">
+                                        Helautomatisk bryggare med flera kaffesorter och varmvatten – framtagen
+                                        för större kontor och mötesrum.
+                                    </p>
+                                    <p class="price-tag mb-0">Pris: 14 995 kr</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Maskin 3 -->
+                        <div class="col-sm-6">
+                            <div class="product-card h-100">
+                                <img src="img/coffee-206142_640.jpg"
+                                     alt="Bean Master Duo" class="img-fluid">
+                                <div class="p-3">
+                                    <h3 class="h5 text-coffee mb-1">Bean Master Duo</h3>
+                                    <p class="mb-2">
+                                        Två bönbehållare, färskmjölkssystem och touchdisplay – för dig som vill
+                                        erbjuda premiumkaffe på jobbet.
+                                    </p>
+                                    <p class="price-tag mb-0">Pris: 19 495 kr</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Maskin 4 -->
+                        <div class="col-sm-6">
+                            <div class="product-card h-100">
+                                <img src="img/coffee-5355428_640.jpg"
+                                     alt="Filter Pro 24/7" class="img-fluid">
+                                <div class="p-3">
+                                    <h3 class="h5 text-coffee mb-1">Filter Pro 24/7</h3>
+                                    <p class="mb-2">
+                                        Klassisk filterbryggare med hög kapacitet – idealisk för konferenser,
+                                        frukostar och större event.
+                                    </p>
+                                    <p class="price-tag mb-0">Pris: 9 495 kr</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Höger: Kaffeparty – Företag / Privat -->
+            <div class="col-lg-5">
+                <div class="section-card h-100">
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="bi bi-people-fill text-coffee me-2 fs-4"></i>
+                        <h2 class="h4 text-coffee mb-0">Kaffeparty</h2>
+                    </div>
+                    <p>
+                        Våra kaffepartyn är perfekta för kickoff, after work, födelsedagar eller bara en
+                        trevlig kväll med vänner och kollegor.
+                    </p>
+
+                    <!-- Företag -->
+                    <div class="card border-0 mb-3 product-card">
+                        <div class="card-body">
+                            <h3 class="h5 text-coffee mb-1">För företag</h3>
+                            <p class="mb-2">
+                                Skapa ett annorlunda och minnesvärt event på kontoret. Vi tar med
+                                kaffemaskiner, bönor, choklad och står för hela upplevelsen.
+                            </p>
+                            <ul class="mb-2">
+                                <li>Upp till ca 50 deltagare</li>
+                                <li>Smakprovning av 5–7 kaffesorter</li>
+                                <li>Genomgång av ursprung, rostning och bryggmetoder</li>
+                                <li>Möjlighet att köpa kaffe och maskiner till företaget</li>
+                            </ul>
+                            <p class="fw-semibold mb-0">Pris från: 9 900 kr exkl. moms</p>
+                        </div>
+                    </div>
+
+                    <!-- Privatpersoner -->
+                    <div class="card border-0 product-card">
+                        <div class="card-body">
+                            <h3 class="h5 text-coffee mb-1">För privatpersoner</h3>
+                            <p class="mb-2">
+                                Bjud hem vänner och familj på ett personligt kaffeparty – hemma hos dig eller
+                                i hyrd lokal.
+                            </p>
+                            <ul class="mb-2">
+                                <li>Rekommenderat 8–20 personer</li>
+                                <li>Smakprovning av 4–5 kaffesorter</li>
+                                <li>Enkla tips för bättre kaffe hemma</li>
+                                <li>Möjlighet att köpa med sig favoritbönorna</li>
+                            </ul>
+                            <p class="fw-semibold mb-0">Pris från: 2 900 kr inkl. moms</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</main>
+
+<footer class="bg-coffee-dark text-white text-center py-3 mt-auto">
+    <div class="container">
+        <small>&copy; 2025 Kaffeparty AB &middot; Webmaster: Webmaster: Poliakov Leo</small>
+    </div>
+</footer>
+
+<script
+  src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+></script>
+</body>
+</html>

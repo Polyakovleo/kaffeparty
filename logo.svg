@@ -1,0 +1,19 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Kaffeparty AB logo">
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="30" fill="#fdf7f1" stroke="#3b2a22" stroke-width="2"/>
+
+  <!-- Coffee cup -->
+  <rect x="18" y="26" width="22" height="14" rx="3" fill="#ffffff" stroke="#3b2a22" stroke-width="2"/>
+  <rect x="38" y="28" width="6" height="8" rx="3" fill="none" stroke="#3b2a22" stroke-width="2"/>
+
+  <!-- Coffee inside the cup -->
+  <rect x="20" y="28" width="18" height="4" fill="#7b4b2a"/>
+
+  <!-- Saucer -->
+  <ellipse cx="29" cy="42" rx="16" ry="3" fill="#f4ede3" stroke="#c58b4b" stroke-width="1.5"/>
+
+  <!-- Steam lines -->
+  <path d="M24 20 C23 18, 23 16, 24 14" stroke="#c58b4b" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M30 20 C29 18, 29 16, 30 14" stroke="#c58b4b" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M36 20 C35 18, 35 16, 36 14" stroke="#c58b4b" stroke-width="2" stroke-linecap="round" fill="none"/>
+</svg>

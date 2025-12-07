@@ -1,0 +1,185 @@
+/* =========================================
+   Coffee Theme – Colors, Fonts, Base Styles
+   ========================================= */
+
+:root {
+    --coffee-dark: #3b2a22;       /* Dark espresso brown - header/footer */
+    --coffee-medium: #7b4b2a;     /* Warm coffee brown - accents */
+    --coffee-light: #f4ede3;      /* Light coffee-cream background */
+    --coffee-cream: #fdf7f1;      /* Soft card background */
+    --coffee-accent: #c58b4b;     /* Caramel accent color (buttons, highlights) */
+}
+
+/* Global body styling */
+body {
+    background-color: var(--coffee-light);
+    color: #2f261f;
+    font-family: "Nunito", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5 {
+    font-family: "Nunito", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    color: var(--coffee-medium);
+    font-weight: 700;
+}
+
+/* Dark coffee header and footer */
+.bg-coffee-dark {
+    background-color: var(--coffee-dark) !important;
+}
+
+/* Coffee accent text color */
+.text-coffee {
+    color: var(--coffee-medium) !important;
+}
+
+/* Accent badge */
+.badge-coffee {
+    background-color: var(--coffee-accent);
+    color: #fff;
+}
+
+/* Coffee button style */
+.btn-coffee {
+    background-color: var(--coffee-accent);
+    border-color: var(--coffee-accent);
+    color: #fff;
+    font-weight: 600;
+    border-radius: 999px;
+    padding-inline: 1.75rem;
+}
+
+.btn-coffee:hover,
+.btn-coffee:focus {
+    background-color: #a97234;
+    border-color: #a97234;
+    color: #fff;
+}
+
+/* =========================================
+   Hero Section with coffee beans background
+   ========================================= */
+
+.hero-section {
+    position: relative;
+    background-image:
+        linear-gradient(to bottom, rgba(0,0,0,0.65), rgba(0,0,0,0.45)),
+        url("img/coffee-15994_640.jpg"); /* cup on beans */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 5.5rem 0;
+}
+
+.hero-title {
+    font-size: clamp(2.4rem, 4vw, 3.2rem);
+}
+
+/* =========================================
+   Cards and Layout Blocks
+   ========================================= */
+
+.section-card {
+    background: var(--coffee-cream);
+    border-radius: 0.9rem;
+    box-shadow: 0 0.3rem 0.9rem rgba(0, 0, 0, 0.06);
+    padding: 2.25rem;
+    margin-bottom: 2.5rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Used on other pages if needed */
+.product-card,
+.profile-card {
+    background: var(--coffee-cream);
+    border-radius: 0.9rem;
+    box-shadow: 0 0.3rem 0.9rem rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Price text styling */
+.price-tag {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--coffee-medium);
+}
+
+/* Card hover */
+.section-card:hover,
+.product-card:hover,
+.profile-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.6rem 1.2rem rgba(0, 0, 0, 0.12);
+}
+
+/* Profile image helper */
+.profile-card img {
+    object-fit: cover;
+    height: 220px;
+}
+
+/* =========================================
+   Icon circles for Kaffeparty block
+   ========================================= */
+
+.icon-circle {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background-color: #f2e2d1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    color: var(--coffee-medium);
+    font-size: 1.3rem;
+}
+
+/* =========================================
+   Simple Fade-In Animation
+   ========================================= */
+
+.fade-in-up {
+    opacity: 0;
+    transform: translateY(12px);
+    animation: fadeInUp 0.6s ease forwards;
+}
+
+.fade-delay-1 {
+    animation-delay: 0.15s;
+}
+
+.fade-delay-2 {
+    animation-delay: 0.3s;
+}
+
+.fade-delay-3 {
+    animation-delay: 0.45s;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================================
+   Responsive tweaks
+   ========================================= */
+
+@media (max-width: 767.98px) {
+    .section-card {
+        padding: 1.5rem;
+    }
+
+    .hero-section {
+        padding: 4rem 0;
+    }
+}
